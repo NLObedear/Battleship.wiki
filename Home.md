@@ -8,7 +8,7 @@ Members:
 * Derek Rosser . (Input ID)
 * Huy Nguyen . 102098890
 
-## Overview of the gameplay
+[Overview](https://github.com/NLObedear/Battleship.wiki.git)
 
 ## Game Screens and flow
 
