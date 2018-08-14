@@ -13,4 +13,4 @@ Team 5
 * Game screens and flow
 * User Interface
 * Gameplay
-* Assets
+* [Assets](https://github.com/NLObedear/Battleship/wiki/Assets)
