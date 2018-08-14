@@ -10,3 +10,4 @@
 * splash
 * hit
 * sunk
+* start/win/lose
