@@ -6,7 +6,7 @@ Members:
 * Jordan Phillips . (Input ID)
 * Matt Watson . 101607839
 * Derek Rosser . (Input ID)
-* Huy Nguyen . (102098890)
+* Huy Nguyen . 102098890
 
 ## Overview of the gameplay
 
