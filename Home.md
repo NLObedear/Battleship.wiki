@@ -8,7 +8,7 @@ Team 5
 * Derek Rosser . (Input ID)
 * Huy Nguyen . 102098890
 
-### Contents (put links to pages)
+### Contents
 * [Overview of the Gameplay](https://github.com/NLObedear/Battleship/wiki/Overview-of-the-gameplay)
 * [Game Screens and Flow](https://github.com/NLObedear/Battleship/wiki/Game-Screens-and-Flow)
 * [User Interface](https://github.com/NLObedear/Battleship/wiki/User-Interface)
