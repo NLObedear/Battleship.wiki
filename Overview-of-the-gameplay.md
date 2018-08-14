@@ -1,1 +1,2 @@
 # Overview of the gameplay
+The description of the story is two people placing their battleships within a defined grid in a way to make it difficult for the opposing player to find and destroy them. Both players then attempt to shoot locations on the grid to damage and destroy battleships once each tile the ship is occupied on the ship is then destroyed. A player is also notified if their shot is a miss or a hit. The first person to destroy all of the other players ships is the winner of the game.
