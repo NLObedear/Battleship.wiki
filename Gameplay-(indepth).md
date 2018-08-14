@@ -14,5 +14,6 @@ Once both players have decided on the position of their ships the game begins an
 
 * Edit (?)
 Maybe add about the use of markers and educated guesses depending on the position of markers; tactics.
+Maybe a separate page/document including a complete rule book and/or tips and tricks?
 
 The first player to destroy all of the opponents ships is the winner of the game. 
