@@ -52,6 +52,7 @@
 * TileView.vb
 > Contains the values that are visible for a given tile.
 
+*resources info
 - Resources; file that contains resources for the game
 	-animations; Contains certain animation details
 		-splash.txt; Contains animation details for the splash and explosion.
