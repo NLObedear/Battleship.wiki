@@ -1,2 +1,22 @@
 # Bug List
 ## A list of all the bugs that were found inside the code that was given to our group. 
+
+*Testing Observations
+- Reference- enemies = you (?) 'AI destroyed enemy ship' -> 'AI destroyed your* ship?'
+- --WINNER-- message; YOU LOSE! message;
+- Explosion asset not used
+- Splash asset not used
+- No SwinAni asset use
+- FileDialog Assets not used
+- Easy -> Medium (no discernable difficulty spike)
+- Hard is more difficult (apparently)
+- Freezes when win (?)
+- Does not save scores after the game is rerun; highscores are stored in .txt
+- Scores not shown when lost- intentional?
+- FPS bar is not within view
+- FPS is either not accurate or too fast-
+- Is the player supposed to get free turn when a hit is made
+- Random button? is that what it was?
+- The directional buttons seems to not be working
+- Placing the ships is offset from the mouse position
+- Namebox after complete only fits 2 letters that are visible, 1 is invisible once the 3rd letter is typed
