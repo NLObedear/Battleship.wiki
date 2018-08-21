@@ -18,3 +18,4 @@ Team 5
 * [Bug List](https://github.com/NLObedear/Battleship/wiki/Bug-List)
 * [File Descriptions](https://github.com/NLObedear/Battleship/wiki/File-Descriptions)
 * [Coding Standards](https://github.com/NLObedear/Battleship/wiki/Coding-Standard)
+* [Extensions](https://github.com/NLObedear/Battleship/wiki/Extensions-Additional-functions) 
