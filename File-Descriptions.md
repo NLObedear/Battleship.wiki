@@ -1,6 +1,8 @@
 # SRC
-* DeploymentController.vb>  Controls the players actions during the deployment phase
-* DiscoveryController.vb > Controls Battle Phase
+* DeploymentController.vb
+> Controls the players actions during the deployment phase
+* DiscoveryController.vb
+> Controls Battle Phase
 * EndingGameController.vb > Managing interactions at the end of a game
 * GameController.vb > Manages the game, and user input
 * GameLogic.vb > The Main game Loop
