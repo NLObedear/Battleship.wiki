@@ -51,3 +51,51 @@
 > File that makes tiles know the location of themselves on the grid- if it has a ship or if it has been shot.
 * TileView.vb
 > Contains the values that are visible for a given tile.
+
+- Resources; file that contains resources for the game
+	-animations; Contains certain animation details
+		-splash.txt; Contains animation details for the splash and explosion.
+		-startup.txt; Contains animation details for the startup swinburne animation
+	-bundles; Contains details for bundles of resources
+		-FileDialog.txt; Contains details for a FileDialog which does not seem present in the game.
+		-splash.txt; Contains details for the splash and explosion animations.
+	-fonts; Contains font files used for the game
+		-arial.ttf;
+		-cour.ttf;
+		-ffaccess.ttf;
+		-maven_pro_regular.ttf;
+		-Fonts that are used across the game for different things
+	-images; Contains images used in the game
+		-deploy; image for the deployment phase of the game
+		-deploy_button_hl; image for the deploy button
+		-deploy_dir_button_horiz; image for when deployed horizontally
+		-deploy_dir_button_vert; image for when deployed vertically
+		-deploy_play_button; image for button to start playing
+		-deploy_randomize_buttone; image to randomize ship placement
+		-discover; image for the playing field while in game- the grid and details on HUD
+		-explosion; spriteset to make the explosion animation
+		-fdFile.png/fdFolder.png/FileDialogFiles; Used for FileDialog- not in game
+		-loader_empty;load_full; Loading bar for game
+		-main_page; the screen at the start for the game
+		-ship_deploy_horiz1-5/ship_deploy_vert1-5; the 5 ships in both horizontal and vertical orientation for the game
+		-splash; the sprite set for the splash animation
+		-SplashBack; The background for the splash animation
+		-Swinburne; The swinburne logo for the intro
+		-SwinburneAni.png; sprite set for the Swinburne Animation (unused?)
+		-SwinGameAni.jpg; sprite set for the Swinburne Animation (unused?)
+	-panels; Contains panels for certain aspects of the game 
+		-FileDialog; details for filedialog panels (unused)
+	-sounds; Contains sounds for the game to use
+		-error; For error occuring
+		-hit; When a ship is hit
+		-horrordrone; (?)
+		-lose; When the player loses
+		-sink; When a ship is sunk
+		-siren; !missing
+		-SwinGameStart.ogg/.wav; startup sound for the game
+		-watershot; When water is shot (same as sink?)
+		-winner; When the player wins
+	-highscores.txt; contains the highscores
+	-SwinGame.icns/SwinGame.ico; The original icons for SwinGame
+
+
