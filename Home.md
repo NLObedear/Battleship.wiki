@@ -14,5 +14,4 @@ Team 5
 * [User Interface](https://github.com/NLObedear/Battleship/wiki/User-Interface)
 * [Gameplay (indepth)](https://github.com/NLObedear/Battleship/wiki/Gameplay-(indepth))
 * [Assets](https://github.com/NLObedear/Battleship/wiki/Assets)
-* [Functional problems]
-(https://github.com/NLObedear/Battleship/wiki/Functional-issues)
+* [Functional problems](https://github.com/NLObedear/Battleship/wiki/Functional-issues)
