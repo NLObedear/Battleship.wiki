@@ -1,7 +1,7 @@
 # Bug List
 ## A list of all the bugs that were found inside the code that was given to our group. 
 
-*Testing Observations
+*Testing Observations (some of them aren't bugs but more about things that are noticed.) 
 - Reference- enemies = you (?) 'AI destroyed enemy ship' -> 'AI destroyed your* ship?'
 - --WINNER-- message; YOU LOSE! message;
 - Explosion asset not used
@@ -16,7 +16,6 @@
 - FPS bar is not within view
 - FPS is either not accurate or too fast-
 - Is the player supposed to get free turn when a hit is made
-- Random button? is that what it was?
 - The directional buttons seems to not be working
 - Placing the ships is offset from the mouse position
 - Namebox after complete only fits 2 letters that are visible, 1 is invisible once the 3rd letter is typed
