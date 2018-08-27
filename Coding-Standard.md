@@ -10,10 +10,7 @@ To make the coding done by one member of the team easy to read for the rest of t
 
 **What to do instead** 
 
-`for( index = 0 ; index < size ; index++ )
-
+`for(index = 0;index < size;index++)
 {
-
-    arrayA[ index ] = arrayB[ index ] ;
-
+arrayA[ index ] = arrayB[ index ];
 }`
