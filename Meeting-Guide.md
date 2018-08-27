@@ -7,4 +7,8 @@ These rules are to help our group have more successful meetings that help us go 
 * Meeting details need to be recorded
 
 ## Week 4/5
-
+Go through all the week 4 activities to see how everyone has gone has been going 
+and evaluate al the tasks and give our opinions to improve and enhance the tasks. 
+10-20 minutes per activity. 
+Go through the week 5 tasks and discuss how we will approach the problems and who will be doing what tasks ahead of the tutorial to gain a head start for the week.
+## Week 6/7
