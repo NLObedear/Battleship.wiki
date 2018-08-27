@@ -20,4 +20,10 @@ arrayA[ index ] = arrayB[ index ];
 
 ***
 
-### 
+### Naming conventions 
+When naming our variables and classes within our code we need them all the follow the rules so when being edited you don't have to go and search for the variables name you can easily remember it. The naming conventions we will be following for variables are: 
+
+***
+
+### Commenting 
+Commenting on code needs to be a small simple sentences or few that allow the reader to quickly and easily obtain the knowledge of what the code following it does and what it interacts with. Comments should not state how something works only what its purpose is. If you feel your comment is becoming too long or complex you need to either re-write your comment and make it shorter or re-write your code to make it easier to explain.
