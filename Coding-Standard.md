@@ -6,7 +6,7 @@ To make the coding done by one member of the team easy to read for the rest of t
 
 **What not to do**
 
-`(for(i=0;i<s;i++){a[i]=b[i];})`
+(for(i=0;i<s;i++){a[i]=b[i];})
 
 **What to do instead** 
 
@@ -17,3 +17,7 @@ for(index = 0; index < size; index++)
 arrayA[ index ] = arrayB[ index ];
 
 }
+
+***
+
+### 
