@@ -4,9 +4,10 @@ The user interface will consist of:
 * highscore screen
 * hud (?); current score, ships sunk/remaining, turns etc.
 * (possibly) mini-grid displaying the enemy grid and hits/misses
+
 ### Main Menu
 * Graphical Elements
-> Dark, Blue themed image depicting a lighthouse looking into the black sea, and images of a compass and a crosshair.
+> Menu buttons displayed at the bottom of the screen in a line.
 * Play
 > Go to the deploy screen to place ships before the game begins.
 * Setup
@@ -37,7 +38,7 @@ The user interface will consist of:
 * Sea Grid
 > The grid where your opponent's ships will reside and where you will be clicking specific coordinates to shoot.
 
-## Shots
+### Shots
 * Hit
 > Graphically shown as a red square.
 * Miss/Splash
