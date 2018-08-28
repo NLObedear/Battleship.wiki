@@ -37,6 +37,10 @@ The user interface will consist of:
 * Sea Grid
 > The grid where your opponent's ships will reside and where you will be clicking specific coordinates to shoot.
 
-
+## Shots
+* Hit
+> Graphically shown as a red square.
+* Miss/Splash
+> Graphically shown as a blue square.
 
 ### highscore
