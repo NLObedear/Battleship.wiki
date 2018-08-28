@@ -1,7 +1,9 @@
 # Bug List
 ## A list of all the bugs that were found inside the code that was given to our group. 
+Each bug will be delegated here with the group members name and student ID, when the bug is being worked on or complete update the Trello board.
 
-*Testing Observations (some of them aren't bugs but more about things that are noticed.) 
+**Testing Observations (some of them aren't bugs but more about things that are noticed.) **
+
 - Reference- enemies = you (?) 'AI destroyed enemy ship' -> 'AI destroyed your* ship?'
 - --WINNER-- message; YOU LOSE! message;
 - Explosion asset not used
