@@ -28,7 +28,14 @@ The user interface will consist of:
 > Begin playing with the AI.
 
 ### gameview
-
+* HUD
+> * Shots: Shows how many shots have been taken.
+> * Hits: Shows how many successful shots have hit a ship.
+> * Splashes: Shows how many unsuccessful shots have not hit a ship.
+* Minimap
+> Displays a graphical view of your own ships and which spaces have been hit or missed.
+* Sea Grid
+> The grid where your opponent's ships will reside and where you will be clicking specific coordinates to shoot.
 
 
 
