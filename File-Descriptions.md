@@ -65,20 +65,31 @@
 > Image for button to start playing
 *deploy_randomize_buttone
 > Image to randomize ship placement
-		-discover; image for the playing field while in game- the grid and details on HUD
-		-explosion; spriteset to make the explosion animation
-		-fdFile.png/fdFolder.png/FileDialogFiles; Used for FileDialog- not in game
-		-loader_empty;load_full; Loading bar for game
-		-main_page; the screen at the start for the game
-		-ship_deploy_horiz1-5/ship_deploy_vert1-5; the 5 ships in both horizontal and vertical orientation for the game
-		-splash; the sprite set for the splash animation
-		-SplashBack; The background for the splash animation
-		-Swinburne; The swinburne logo for the intro
-		-SwinburneAni.png; sprite set for the Swinburne Animation (unused?)
-		-SwinGameAni.jpg; sprite set for the Swinburne Animation (unused?)
+*discover.jpg
+> Image for the playing field while in game- the grid and details on HUD
+*explosion.png
+> Spriteset to make the explosion animation
+*fdFile.png/fdFolder.png/FileDialogFiles
+> Used for FileDialog- not in game
+*loader_empty;load_full.png
+> Image for Loading bar for game
+*main_page.png
+> Image for the screen at the start for the game
+*ship_deploy_horiz1-5/ship_deploy_vert1-5.png
+> Images for the 5 ships in both horizontal and vertical orientation for the game
+*splash.png
+> The sprite set for the splash animation
+*SplashBack
+> The background image for the intro splash animation
+*Swinburne
+> The swinburne logo for the intro
+*SwinburneAni.png
+> Sprite set for the Swinburne Animation (unused?)
+*SwinGameAni.jpg
+> Sprite set for the Swinburne Animation (unused?)
 
 
-*resources info (more visible in edit)
+resources info (more visible in edit)
 - Resources; file that contains resources for the game
 	-animations; Contains certain animation details
 		-splash.txt; Contains animation details for the splash and explosion.
