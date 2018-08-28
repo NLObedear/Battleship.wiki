@@ -12,3 +12,4 @@ and evaluate al the tasks and give our opinions to improve and enhance the tasks
 10-20 minutes per activity. 
 Go through the week 5 tasks and discuss how we will approach the problems and who will be doing what tasks ahead of the tutorial to gain a head start for the week.
 ## Week 6/7
+Go though all previous activities ensuring everything is complete before moving onto week 6/7. Delegate each task to group members on who will be implementing what feature and who will be fixing what bugs. Ensuring each addition is documented and adjusted on Trello.  
