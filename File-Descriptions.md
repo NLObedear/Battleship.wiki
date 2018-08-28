@@ -79,15 +79,18 @@
 > Images for the 5 ships in both horizontal and vertical orientation for the game
 * splash.png
 > The sprite set for the splash animation
-* SplashBack
+* SplashBack.png
 > The background image for the intro splash animation
-* Swinburne
+* Swinburne.png
 > The swinburne logo for the intro
 * SwinburneAni.png
 > Sprite set for the Swinburne Animation (unused?)
 * SwinGameAni.jpg
 > Sprite set for the Swinburne Animation (unused?)
 
+## Resources / Highscore
+* highscore.txt
+> File for storing highscores
 
 resources info (more visible in edit)
 - Resources; file that contains resources for the game
