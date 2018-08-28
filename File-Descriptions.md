@@ -52,6 +52,32 @@
 * TileView.vb
 > Contains the values that are visible for a given tile.
 
+## Resources / Images
+*deploy.jpg 
+> Image for the deployment phase of the game
+*deploy_button_hl.png 
+> Image for the deploy button
+*deploy_dir_button_horiz.png
+> Image for when deployed horizontally
+*deploy_dir_button_vert.png
+> Image for when deployed vertically
+*deploy_play_button.png
+> Image for button to start playing
+*deploy_randomize_buttone
+> Image to randomize ship placement
+		-discover; image for the playing field while in game- the grid and details on HUD
+		-explosion; spriteset to make the explosion animation
+		-fdFile.png/fdFolder.png/FileDialogFiles; Used for FileDialog- not in game
+		-loader_empty;load_full; Loading bar for game
+		-main_page; the screen at the start for the game
+		-ship_deploy_horiz1-5/ship_deploy_vert1-5; the 5 ships in both horizontal and vertical orientation for the game
+		-splash; the sprite set for the splash animation
+		-SplashBack; The background for the splash animation
+		-Swinburne; The swinburne logo for the intro
+		-SwinburneAni.png; sprite set for the Swinburne Animation (unused?)
+		-SwinGameAni.jpg; sprite set for the Swinburne Animation (unused?)
+
+
 *resources info (more visible in edit)
 - Resources; file that contains resources for the game
 	-animations; Contains certain animation details
@@ -67,23 +93,7 @@
 		-maven_pro_regular.ttf;
 		-Fonts that are used across the game for different things
 	-images; Contains images used in the game
-		-deploy; image for the deployment phase of the game
-		-deploy_button_hl; image for the deploy button
-		-deploy_dir_button_horiz; image for when deployed horizontally
-		-deploy_dir_button_vert; image for when deployed vertically
-		-deploy_play_button; image for button to start playing
-		-deploy_randomize_buttone; image to randomize ship placement
-		-discover; image for the playing field while in game- the grid and details on HUD
-		-explosion; spriteset to make the explosion animation
-		-fdFile.png/fdFolder.png/FileDialogFiles; Used for FileDialog- not in game
-		-loader_empty;load_full; Loading bar for game
-		-main_page; the screen at the start for the game
-		-ship_deploy_horiz1-5/ship_deploy_vert1-5; the 5 ships in both horizontal and vertical orientation for the game
-		-splash; the sprite set for the splash animation
-		-SplashBack; The background for the splash animation
-		-Swinburne; The swinburne logo for the intro
-		-SwinburneAni.png; sprite set for the Swinburne Animation (unused?)
-		-SwinGameAni.jpg; sprite set for the Swinburne Animation (unused?)
+		
 	-panels; Contains panels for certain aspects of the game 
 		-FileDialog; details for filedialog panels (unused)
 	-sounds; Contains sounds for the game to use
