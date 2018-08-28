@@ -3,6 +3,6 @@
 
 
 
-* More sound effects + music
+* Sound effects + Music
 * Different art assets
 * saved highscores
