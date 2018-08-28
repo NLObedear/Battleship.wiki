@@ -27,7 +27,7 @@ The user interface will consist of:
 * Play
 > Begin playing with the AI.
 
-### gameview
+### Gameview
 * HUD
 > * Shots: Shows how many shots have been taken.
 > * Hits: Shows how many successful shots have hit a ship.
