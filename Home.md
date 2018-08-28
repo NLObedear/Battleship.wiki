@@ -3,7 +3,7 @@ Team 5
 
 ### Members:
 * Nicholas Laverty . 102100229
-* Jordan Phillips . (Input ID)
+* Jordan Phillips . 101809949
 * Matt Watson . 101607839
 * Derek Rosser . 6818943
 * Huy Nguyen . 102098890
