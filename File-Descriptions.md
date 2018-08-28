@@ -53,39 +53,39 @@
 > Contains the values that are visible for a given tile.
 
 ## Resources / Images
-*deploy.jpg 
+* deploy.jpg 
 > Image for the deployment phase of the game
-*deploy_button_hl.png 
+* deploy_button_hl.png 
 > Image for the deploy button
-*deploy_dir_button_horiz.png
+* deploy_dir_button_horiz.png
 > Image for when deployed horizontally
-*deploy_dir_button_vert.png
+* deploy_dir_button_vert.png
 > Image for when deployed vertically
-*deploy_play_button.png
+* deploy_play_button.png
 > Image for button to start playing
-*deploy_randomize_buttone
+* deploy_randomize_buttone
 > Image to randomize ship placement
-*discover.jpg
+* discover.jpg
 > Image for the playing field while in game- the grid and details on HUD
-*explosion.png
+* explosion.png
 > Spriteset to make the explosion animation
-*fdFile.png/fdFolder.png/FileDialogFiles
+* fdFile.png/fdFolder.png/FileDialogFiles
 > Used for FileDialog- not in game
-*loader_empty;load_full.png
+* loader_empty;load_full.png
 > Image for Loading bar for game
-*main_page.png
+* main_page.png
 > Image for the screen at the start for the game
-*ship_deploy_horiz1-5/ship_deploy_vert1-5.png
+* ship_deploy_horiz1-5/ship_deploy_vert1-5.png
 > Images for the 5 ships in both horizontal and vertical orientation for the game
-*splash.png
+* splash.png
 > The sprite set for the splash animation
-*SplashBack
+* SplashBack
 > The background image for the intro splash animation
-*Swinburne
+* Swinburne
 > The swinburne logo for the intro
-*SwinburneAni.png
+* SwinburneAni.png
 > Sprite set for the Swinburne Animation (unused?)
-*SwinGameAni.jpg
+* SwinGameAni.jpg
 > Sprite set for the Swinburne Animation (unused?)
 
 
