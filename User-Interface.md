@@ -43,4 +43,7 @@ The user interface will consist of:
 * Miss/Splash
 > Graphically shown as a blue square.
 
-### highscore
+### Highscore
+* Graphical Elements
+> A row of white text- with the title of 'High Scores', displaying scores in a format of:
+> * no. | Name | Score
