@@ -19,3 +19,6 @@
 - The directional buttons seems to not be working
 - Placing the ships is offset from the mouse position
 - Namebox after complete only fits 2 letters that are visible, 1 is invisible once the 3rd letter is typed
+
+* Report list
+> No TODO, BUG, FIXME comments were found within SRC.
