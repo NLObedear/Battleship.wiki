@@ -48,3 +48,10 @@ The user interface will consist of:
 * Graphical Elements
 > A row of white text- with the title of 'High Scores', displaying scores in a format of:
 > * no. | Name | Score
+
+### Other
+* FPS Counter
+> Shows the current frames per second the game is performing.
+> * **Is inaccurate**
+> * **Is constant / Stuck**
+> * to be removed?
