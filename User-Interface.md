@@ -5,7 +5,7 @@ The user interface will consist of:
 * hud (?); current score, ships sunk/remaining, turns etc.
 * (possibly) mini-grid displaying the enemy grid and hits/misses
 ### Main Menu
-*Graphical Elements
+* Graphical Elements
 > Dark, Blue themed image depicting a lighthouse looking into the black sea, and images of a compass and a crosshair.
 * Play
 > Go to the deploy screen to place ships before the game begins.
