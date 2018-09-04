@@ -28,7 +28,7 @@ When naming our variables and classes within our code we need them all the follo
 ### Commenting 
 Commenting on code needs to be a small simple sentences or few that allow the reader to quickly and easily obtain the knowledge of what the code following it does and what it interacts with. Comments should not state how something works only what its purpose is. If you feel your comment is becoming too long or complex you need to either re-write your comment and make it shorter or re-write your code to make it easier to explain.
 
-#Converter used for Code Conversion to C#
+# Converter used for Code Conversion to C#
 converter.telerik.com
 
 Coding convention = PascalCaseMethods, _camelCaseVariables
