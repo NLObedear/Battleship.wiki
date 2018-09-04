@@ -5,4 +5,7 @@
 
 * Sound effects + Music
 * Different art assets
+* Animations
 * saved highscores
+* Adjustable grid
+* Different modes (?)
