@@ -12,7 +12,7 @@ Team 5
 * [Overview of the Gameplay](https://github.com/NLObedear/Battleship/wiki/Overview-of-the-gameplay)
 * [Game Screens and Flow](https://github.com/NLObedear/Battleship/wiki/Game-Screens-and-Flow)
 * [User Interface](https://github.com/NLObedear/Battleship/wiki/User-Interface)
-* [Gameplay (indepth)](https://github.com/NLObedear/Battleship/wiki/Gameplay-(indepth))
+* [Gameplay](https://github.com/NLObedear/Battleship/wiki/Gameplay-(indepth))
 * [Assets](https://github.com/NLObedear/Battleship/wiki/Assets)
 * [Functional problems](https://github.com/NLObedear/Battleship/wiki/Functional-issues)
 * [Bug List](https://github.com/NLObedear/Battleship/wiki/Bug-List)
