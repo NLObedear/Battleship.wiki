@@ -21,3 +21,4 @@ Team 5
 * [Meeting Guideline](https://github.com/NLObedear/Battleship/wiki/Meeting-Guide)
 * [Extensions](https://github.com/NLObedear/Battleship/wiki/Extensions-Additional-functions) 
 * [Coding Standards](https://github.com/NLObedear/Battleship/wiki/Coding-Standards)
+* [Theme & Design](https://github.com/NLObedear/Battleship/wiki/Theme-&-Design)
