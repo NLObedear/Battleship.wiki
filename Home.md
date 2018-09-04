@@ -17,7 +17,6 @@ Team 5
 * [Functional problems](https://github.com/NLObedear/Battleship/wiki/Functional-issues)
 * [Bug List](https://github.com/NLObedear/Battleship/wiki/Bug-List)
 * [File Descriptions](https://github.com/NLObedear/Battleship/wiki/File-Descriptions)
-* [Coding Standards](https://github.com/NLObedear/Battleship/wiki/Coding-Standard)
 * [Meeting Guideline](https://github.com/NLObedear/Battleship/wiki/Meeting-Guide)
 * [Extensions](https://github.com/NLObedear/Battleship/wiki/Extensions-Additional-functions) 
 * [Coding Standards](https://github.com/NLObedear/Battleship/wiki/Coding-Standards)
