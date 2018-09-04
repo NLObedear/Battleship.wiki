@@ -18,6 +18,3 @@ Maybe a separate page/document including a complete rule book and/or tips and tr
 
 The first player to destroy all of the opponents ships is the winner of the game. 
 
-### High Scores
-The winner of the game may record their name and score here on this list for prosperity. Once you have won just type you name in and hit enter. The high scores may be viewed from the main menu at any time.
-
