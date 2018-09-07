@@ -1,7 +1,7 @@
 ...
 ## Game Screens & Flow
 * Start-up/Splash
-![](![main](https://user-images.githubusercontent.com/42161817/45223321-41c81580-b2fa-11e8-9045-7b5b0ba1c679.png))
+![main](https://user-images.githubusercontent.com/42161817/45223444-94a1cd00-b2fa-11e8-884a-760fd66d46a1.png)
 
 * Main Menu (w/ Play, Setup, Scores & Quit)
 > * Play: Go to Deploy Screen
