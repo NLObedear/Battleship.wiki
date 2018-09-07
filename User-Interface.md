@@ -1,9 +1,15 @@
 The user interface will consist of:
-* main menu
-* gameview
-* highscore screen
-* hud (?); current score, ships sunk/remaining, turns etc.
+* Splash Screen
+* Main Menu
+* Gameview
+* High-score screen
+* Winning Screen
+* HUD (?); current score, ships sunk/remaining, turns etc.
 * (possibly) mini-grid displaying the enemy grid and hits/misses
+
+### Splash Screen
+* Graphical Elements:
+> Title over ocean as the game loads
 
 ### Main Menu
 * Graphical Elements
@@ -44,10 +50,15 @@ The user interface will consist of:
 * Miss/Splash
 > Graphically shown as a blue square.
 
-### Highscore
+### High-score
 * Graphical Elements
 > A row of white text- with the title of 'High Scores', displaying scores in a format of:
 > * no. | Name | Score
+
+### Winning Screen
+* Graphical Elements
+> Large banner across game screen displaying to the user whether the lost or won
+
 
 ### Other
 * FPS Counter
