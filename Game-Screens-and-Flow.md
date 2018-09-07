@@ -15,6 +15,7 @@
 
 * Win/Lose Screen
 * Top Scores
+
 ![score](https://user-images.githubusercontent.com/42161817/45223378-6e7c2d00-b2fa-11e8-9cfb-686b940b4fb5.png)
 
 Startup -> Main menu -> Choose option -> Play/Setup/Scores/Quit -> Deploy Ships -> Play game by shooting coordinates -> Result Screen -> Top Scores -> Repeat Choose option
