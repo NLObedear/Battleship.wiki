@@ -4,6 +4,7 @@
 
 
 * Sound effects + Music
+> New sound effects and music depending on theme.
 * Different art assets
 > Changing visual style depending on the theme or aesthetic that is being aimed for.
 * Animations
