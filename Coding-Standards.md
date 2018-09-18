@@ -34,7 +34,7 @@ converter.telerik.com
 
 Coding convention = PascalCaseMethods, _camelCaseVariables
 ```
-# Converters we didn't choose:
+# Other tools that could be used to convert VB.NET to C#
 Other converters that we could've used included the "Code Converter C# to/from VB.NET" extension that is available for Visual Basic on the Visual Basic Marketplace. Once installed, it allows you to convert either snippets or whole files of code to C# from VB.NET by simply right-clicking.
 Another potential converter was the "MindFusion" code converter. It has a similar interface to our prerfered option, "Telerik", but we chose Telerik over this converter as MindFusion was broken and did not convert code when it was prompted to.
 
