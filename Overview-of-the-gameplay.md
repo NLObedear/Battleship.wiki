@@ -1,6 +1,6 @@
 # Overview of the gameplay
 ## Description
-* **_Battleship_** revolves around two players attempting to guess the coordinates of the opposing player's ship to destroy them, and eliminating them before their own ships are destroyed. 
+**_Battleship_** revolves around two players attempting to guess the coordinates of the opposing player's ship to destroy them, and eliminating them before their own ships are destroyed. 
 
 * At the start of the game, each player places their battleships with varying lengths within a defined grid in a way to make it difficult for the opposing player to discover and destroy.
  
