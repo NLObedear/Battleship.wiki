@@ -6,6 +6,6 @@
 ## Visuals and Audio
 * The visuals and audio of the game will adopt a very simple but attractive style, and will use 8/16-bit sprite/models and classic sound effects to give the unique charm of games in an older era, as well as making the game easier to design.
 
-## Supported OS
+## Operating Systems
 * The target platform of the game is Windows, and will support most versions.
 
