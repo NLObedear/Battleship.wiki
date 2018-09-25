@@ -25,7 +25,7 @@ Each bug will be delegated here with the group members name and student ID, when
 - Placing the ships is offset from the mouse position
 - Namebox after complete only fits 2 letters that are visible, 1 is invisible once the 3rd letter is typed
 
-* Report list
+## **Fixing Comments Found**
 > No TODO, BUG, FIXME comments were found within SRC.
 
 ## **Conversion Errors**
