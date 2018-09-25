@@ -8,7 +8,8 @@
 If a player correctly guesses a tile where part of a ship resides, a hit marker is placed on the ship. 
 However, if the tile is not occupied by a ship, a miss marker is placed. 
 
-Once a ship has been completely hit, it is sunk. The person who successfully destroys the other player's ship is the winner of the game.
+* Once a ship has been completely hit, it is sunk. 
+The person who successfully destroys the other player's ships is the winner of the game.
 
 
 ## Visuals and Audio
