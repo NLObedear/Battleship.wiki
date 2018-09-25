@@ -92,35 +92,3 @@
 * highscore.txt
 > File for storing highscores
 
-resources info (more visible in edit)
-- Resources; file that contains resources for the game
-	-animations; Contains certain animation details
-		-splash.txt; Contains animation details for the splash and explosion.
-		-startup.txt; Contains animation details for the startup swinburne animation
-	-bundles; Contains details for bundles of resources
-		-FileDialog.txt; Contains details for a FileDialog which does not seem present in the game.
-		-splash.txt; Contains details for the splash and explosion animations.
-	-fonts; Contains font files used for the game
-		-arial.ttf;
-		-cour.ttf;
-		-ffaccess.ttf;
-		-maven_pro_regular.ttf;
-		-Fonts that are used across the game for different things
-	-images; Contains images used in the game
-		
-	-panels; Contains panels for certain aspects of the game 
-		-FileDialog; details for filedialog panels (unused)
-	-sounds; Contains sounds for the game to use
-		-error; For error occuring
-		-hit; When a ship is hit
-		-horrordrone; (?)
-		-lose; When the player loses
-		-sink; When a ship is sunk
-		-siren; !missing
-		-SwinGameStart.ogg/.wav; startup sound for the game
-		-watershot; When water is shot (same as sink?)
-		-winner; When the player wins
-	-highscores.txt; contains the highscores
-	-SwinGame.icns/SwinGame.ico; The original icons for SwinGame
-
-
