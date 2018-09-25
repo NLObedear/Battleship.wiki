@@ -2,7 +2,7 @@
 ## Description
 * **_Battleship_** revolves around two players attempting to guess the coordinates of the opposing player's ship to destroy them, and eliminating them before their own ships are destroyed. 
 
-At the start of the game, each player places their battleships with varying lengths within a defined grid in a way to make it difficult for the opposing player to discover and destroy. 
+* At the start of the game, each player places their battleships with varying lengths within a defined grid in a way to make it difficult for the opposing player to discover and destroy. 
 
 Both players then take turns to attempt to shoot at a location where there may be a ship. If a player correctly guesses a tile where part of a ship resides, a hit marker is placed on the ship. 
 
