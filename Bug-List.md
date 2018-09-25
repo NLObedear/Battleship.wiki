@@ -27,7 +27,10 @@ Each bug will be delegated here with the group members name and student ID, when
 
 * Report list
 > No TODO, BUG, FIXME comments were found within SRC.
+
 * Conversion Errors
 > Error found specifically in C# Code associated with the Sea Grid.
 > Issue seems to be related to being unable to identify coordinates or accepts values into a method, possibly a result of using the deprecated methods used in SwinGame, or the fact that a foreign library is being used that the converter could not interpret properly and therefore could not convert the methods used by SwinGame properly.
-> 
+> Specifically in SeaGrid.vb, when trying to convert the program using **http://converter.telerik.com/**, which was then attempted to be fixed manually. 
+> In addition to this, multiple bugs were found throughout the code, likely caused by the inaccuracy of an online converter failing to interpret functions from SwinGame libraries.
+> The online-converted C# code was unable to be used, and was then abandoned for a working C# version by the tutor.
