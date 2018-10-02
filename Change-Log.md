@@ -7,7 +7,7 @@
  - Added Win & Lose sound effects
 
 # Project Progress
-- 28/9/2018 Fixed Bugs
+> 28/9/2018 Fixed Bugs
  - - Deploying offset
  - - Rotate ships
  - - High-Scores
