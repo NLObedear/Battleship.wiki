@@ -9,9 +9,13 @@
 # Project Progress
 - 28/9/2018 Fixed Bugs
 > Deploying offset
+
 > Rotate ships
+
 > High-Scores
-Sound Effects
+
+>Sound Effects
+
 - 25/9/2018 Working C# Version converted successfully 
 > SwinGame Template found
 > Tutor's C# Scripts used
