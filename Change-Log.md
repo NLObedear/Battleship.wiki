@@ -18,6 +18,9 @@
 
 - 25/9/2018 Working C# Version converted successfully 
 > SwinGame Template found
+
 > Tutor's C# Scripts used
+
 > Imported resources from the VB Project
+
 > Run working 
