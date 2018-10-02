@@ -6,7 +6,7 @@
  - fixed a bug where the high-scores did not save
  - Added Win & Lose sound effects
 
-# Project Progress
+## Project Progress
 - 28/9/2018 Fixed Bugs
 > Deploying offset
 
